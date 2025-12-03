@@ -1,0 +1,47 @@
+/* Global */
+*{margin:0;padding:0;box-sizing:border-box;font-family:"Poppins",sans-serif;}
+body{background:#f4f6f9;color:#333;transition:0.3s;}
+.dark-mode{background:#1c1c1c;color:#eee;}
+.dark-mode header{background:#111;}
+.dark-mode footer{background:#111;}
+.dark-mode .project,.dark-mode .skill .progress div{background:#333;}
+
+/* Header */
+header{text-align:center;padding:50px 20px;background:linear-gradient(135deg,#2b5876,#4e4376);color:#fff;border-bottom-left-radius:40px;border-bottom-right-radius:40px;}
+.profile-img{width:130px;height:130px;border-radius:50%;border:3px solid #fff;object-fit:cover;margin-bottom:10px;}
+.typing{font-size:20px;margin-bottom:15px;}
+.btn-area button{padding:10px 22px;margin:5px;background:#00d084;border:none;border-radius:20px;font-weight:bold;color:#fff;cursor:pointer;transition:0.3s;}
+.btn-area button:hover{background:#00b06f;}
+
+/* Social Links in Header */
+.social-links{margin-top:15px;}
+.social-links a{text-decoration:none;color:#fff;margin:0 10px;font-size:20px;transition:0.3s;}
+.social-links a:hover{color:#00d084;transform:translateY(-2px);}
+
+/* Sections */
+section{padding:40px 20px; max-width:850px;margin:auto;}
+h2{margin-bottom:15px;font-size:26px;}
+
+/* Skills */
+.skill{margin-bottom:15px;}
+.skill p{margin-bottom:5px;}
+.progress{width:100%;background:#ddd;height:12px;border-radius:6px;}
+.progress div{height:12px;background:#00d084;border-radius:6px;transition:1s;}
+
+/* Projects */
+.project{background:#fff;padding:20px;margin-bottom:15px;border-radius:12px;box-shadow:0 2px 6px rgba(0,0,0,.15);transition:0.3s;}
+.project:hover{transform:translateY(-4px);box-shadow:0 6px 16px rgba(0,0,0,.25);}
+
+/* Contact */
+.contact form{display:flex;flex-direction:column;gap:10px;}
+.contact input,.contact textarea{padding:12px;border:none;border-radius:8px;background:#fff;box-shadow:0 2px 6px rgba(0,0,0,.15);}
+.contact button{padding:12px;background:#2b5876;color:#fff;border:none;border-radius:8px;cursor:pointer;transition:0.3s;}
+.contact button:hover{background:#203f56;}
+
+/* Footer */
+footer{text-align:center;padding:20px;background:#2b5876;color:#fff;margin-top:30px;border-top-left-radius:40px;border-top-right-radius:40px;}
+
+/* Floating Social Bar */
+.floating-social{position:fixed;top:50%;left:0;transform:translateY(-50%);display:flex;flex-direction:column;background:transparent;}
+.floating-social a{display:block;margin:5px;background:#2b5876;color:#fff;width:40px;height:40px;text-align:center;line-height:40px;border-radius:50%;transition:0.3s;font-size:18px;}
+.floating-social a:hover{background:#00d084;color:#fff;transform:translateX(5px);}
